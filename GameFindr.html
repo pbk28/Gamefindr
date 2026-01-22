@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameFindr</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>GameFindr</h1>
+    </header>
+    <main>
+        <section>
+            <h2 style="text-align: center;">What This Website Is Used For</h2>
+            <p style="text-align: center;">This website will help users find where games from classic franchises are legally available for download.</p>
+            <h3 style="text-align: center;">Select a franchise to get started</h2>
+            <style>
+                h3 {
+                    font-size: 28px;
+                }
+            </style>
+            <style>
+                h2 {
+                    font-size: 36px;
+                }
+            </style>
+            <head>
+  <div class="box-container">
+    <style>
+    .box {
+      width: 200px;
+      height: 150px;
+      background-color: lightblue; /* Controlls color of boxes */
+      border: 2px solid #000;
+      padding: 10px;
+      margin: 20px;
+    }
+  </style>
+    <div class="box">Mario</div> <!-- Creates the boxes -->
+    <div class="box">Donkey Kong</div>
+    <div class="box">Zelda</div>
+    <div class="box">Metroid</div>
+
+    </div>
+    <div class="box-container"> <!-- Creates the new row of boxes -->
+        <div class="box">Kirby</div>
+        <div class="box">Star Fox</div>
+        <div class="box">Pokémon</div>
+        <div class="box">F-Zero</div>
+    </div>
+
+     <div class="box-container">
+        <div class="box">Fire Emblem</div>
+        <div class="box">Earthbound</div>
+        <div class="box">Yoshi</div>
+        <div class="box">Pikmin</div>
+    </div>
+    <style>
+        .box {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet"> <!-- Creates the font and controlls the size of the text -->
+    <style> 
+        .box { 
+            font-family: 'Press Start 2P', cursive;
+            font-size: 18px;
+        }
+    </style>
+    <style> /* Rounds out edges of boxes */
+        .box {
+            border-radius: 15px;
+        }
+    </style>
+</div>
+  
+  
+</head>
+<body>
+
+<style>
+    .box-container {
+        display: flex;
+        gap: 20px;
+    }
+</style>
+</body>
+
+        </section>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 0;
+                background-color: #0fa5dc; /* Controlls color of background */
+            }
+            header {
+                background-color: #13055d;
+                color: white; 
+                padding: 10px 0;
+                text-align: center;
+            }
+            
+        </style>
+        <style>
+            .box {
+                cursor: pointer;
+                transition: box-shadow 0.2s;
+            }
+            .box:hover {
+                box-shadow: 0 0 10px #333;
+                background-color: #87ceeb;
+            }
+        </style>
+        <script>
+            // Map box names to URLs
+            const boxLinks = {
+                "Mario": "mario.html",
+                "Donkey Kong": "donkeykong.html",
+                "Zelda": "zelda.html",
+                "Metroid": "metroid.html",
+                "Kirby": "kirby.html",
+                "Star Fox": "starfox.html",
+                "Pokémon": "pokemon.html",
+                "F-Zero": "fzero.html",
+                "Fire Emblem": "fireemblem.html",
+                "Earthbound": "earthbound.html",
+                "Yoshi": "yoshi.html",
+                "Pikmin": "pikmin.html"
+            };
+
+            document.querySelectorAll('.box').forEach(box => {
+                box.addEventListener('click', function() {
+                    const page = boxLinks[box.textContent.trim()];
+                    if (page) {
+                        window.location.href = page;
+                    }
+                });
+            });
+        </script>
+
+    </main>
+    <footer>
+        <p>&copy; 2024 Perry Krawiec. All rights reserved.</p>
+    </footer>
+</body>
+</html>
